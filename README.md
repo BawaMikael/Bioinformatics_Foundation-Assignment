@@ -74,11 +74,11 @@ wget https://ftp.ensembl.org/pub/current_gff3/acanthochromis_polyacanthus/Acanth
 
 Genome Overview
 
-![IGV_Overview] (IGV_Overview.png)
+![IGV_Overview](IGV_Overview.png)
 
 Gene Structure Zoomed View
 
-![IGV_Gene_Feature_Zoomed] (IGV_Gene_Feature_Zoomed.png)
+![IGV_Gene_Feature_Zoomed](IGV_Gene_Feature_Zoomed.png)
 
 
 
